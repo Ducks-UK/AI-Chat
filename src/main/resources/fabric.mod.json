@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "duckgpt",
+  "version": "${version}",
+  "name": "DuckGPT Chat",
+  "description": "Optional Gemini-powered processing for outgoing Minecraft chat messages.",
+  "authors": ["Ducks-UK"],
+  "contact": {
+    "sources": "https://github.com/Ducks-UK/AI-Chat"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.ducksuk.duckgpt.DuckGptClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
