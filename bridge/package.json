@@ -1,0 +1,8 @@
+{
+  "name": "duckgpt-minecraft-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local relay between the DuckGPT WebLLM browser page and the Minecraft Fabric mod",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
